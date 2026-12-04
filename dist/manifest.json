@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "version": "v0.1.212",
+  "build_stamp": "04 Dec 06:23",
+  "build_label": "Defilade Demo v0.1.212 (Build 04 Dec 06:23)",
+  "released_at": "2026-12-04T16:08:22+08:00",
+  "known_builds": [
+    {
+      "stamp": "04 Dec 06:23",
+      "size": 3959447628,
+      "sha256": "9666137367D6836B9A545C96892B2D0D3232F77C68ABE58A69E7ED7877D0CEA3",
+      "label": "Defilade Demo v0.1.212 (Build 04 Dec 06:23)"
+    },
+    {
+      "stamp": "03 Dec 23:57",
+      "size": 3959186732,
+      "sha256": "509168D24209B4C0B982B83F38D30E9BA2FD14367537D07BD505E3528A76C002",
+      "label": "Defilade Demo v0.1.212 (Build 03 Dec 23:57)"
+    }
+  ],
+  "packages": {
+    "zh": {
+      "filename": "Defilade-Demo-v0.1.212-zh-CN.zip",
+      "display_name": "Defilade-Demo-v0.1.212-20261204-1520-zh-CN-一键汉化包.zip",
+      "size": 3233337,
+      "sha256": "BE92AE6F018A85BA48004FE10226E02509DDF85DAED1743CC51EBEF73E9B4F9D"
+    },
+    "lan": {
+      "filename": "Defilade-Demo-v0.1.212-lan.zip",
+      "display_name": "Defilade-Demo-v0.1.212-联机补丁.zip",
+      "size": 161150,
+      "sha256": "0F2CF88BADCC67BEEE31DED8CBD459D975E08AD1B7E49A8E57635B5C27F8DCBE"
+    },
+    "unlock": {
+      "filename": "Defilade-Demo-v0.1.212-unlock.zip",
+      "display_name": "Defilade-Demo-v0.1.212-地图解锁补丁.zip",
+      "size": 161306,
+      "sha256": "4753863BB17FAEDA3F3B0EFDC72647298269B1332F57678FBEBBFE09D265E25B"
+    },
+    "all": {
+      "filename": "Defilade-Demo-v0.1.212-lan-unlock.zip",
+      "display_name": "Defilade-Demo-v0.1.212-联机+地图解锁补丁.zip",
+      "size": 162182,
+      "sha256": "72A0CC7513EA0DC278CF3D100A3BCAFB5A57135266E6A37E4D2004D93858249C"
+    },
+    "speed": {
+      "filename": "Defilade-Demo-v0.1.212-speed.zip",
+      "display_name": "Defilade-Demo-v0.1.212-游戏倍速补丁.zip",
+      "size": 158196,
+      "sha256": "DD3527D4B47CAEEA01C20A82A37B44B253109E4046CD42709990ED1DC5B93015"
+    },
+    "bundle": {
+      "filename": "Defilade-Demo-v0.1.212-bundle.zip",
+      "display_name": "Defilade-Demo-v0.1.212-汉化+联机+地图解锁整合包.zip",
+      "size": 3391784,
+      "sha256": "BF7A210E9F19DFA91313477E36C7C42BF092F6D0D2E64B82093EC0A0D5C215C4"
+    }
+  }
+}
