@@ -3,9 +3,10 @@
   "version": "v0.1.212",
   "build_stamp": "04 Dec 06:23",
   "build_label": "Defilade Demo v0.1.212 (Build 04 Dec 06:23)",
-  "released_at": "2026-12-04T17:45:41+08:00",
+  "released_at": "2026-12-04T21:58:26+08:00",
   "optional_update": true,
   "update_notes": [
+    "修复安装解锁类补丁后「单人游戏 → 新手教程」入口被隐藏的问题",
     "解锁全部 12 种 AI 指挥官风格（锋矢/猛攻/铁壁/袭扰/铁甲/军需/诡道等），悬停可看战术说明",
     "补全 AI 指挥官信达雅中文译名及 v0.1.212 新增界面文案（共 13,358 条词条）",
     "优化自动更新线路（GitHub 直连优先 + jsDelivr CDN + 加速镜像，支持 SHA-256 校验）"
@@ -34,32 +35,32 @@
     "lan": {
       "filename": "Defilade-Demo-v0.1.212-lan.zip",
       "display_name": "Defilade-v0.1.212-联机补丁.zip",
-      "size": 164610,
-      "sha256": "38DB7EADD32DFF2F031C2AB50C3E54E8FA7CF08B4EC731A13149AC4065E7CFEB"
+      "size": 165367,
+      "sha256": "ECE221161DFF70E72FD269AE4FBDDAF9FF8F1938E9EF713AC1C886F31F3D95B8"
     },
     "unlock": {
       "filename": "Defilade-Demo-v0.1.212-unlock.zip",
       "display_name": "Defilade-v0.1.212-地图解锁.zip",
-      "size": 164562,
-      "sha256": "D6C39FDD94EBA25FFB627CE041ADACDA64613D04CF5CE5A1BEE755A4851234B0"
+      "size": 165319,
+      "sha256": "CFF70927769070FA6899B0B825CD275A7798B0E2CA746012AE2F07653CFF3CA7"
     },
     "all": {
       "filename": "Defilade-Demo-v0.1.212-lan-unlock.zip",
       "display_name": "Defilade-v0.1.212-联机+解锁.zip",
-      "size": 165236,
-      "sha256": "1916951EDAAF6AB8D9EF6C2D4B78DECC5FFD455C8BED384D828E38A53A90C2A2"
+      "size": 165992,
+      "sha256": "7154B0D39DABA93212C7C28BE16291C892A4F894424D0BE8838883C674025727"
     },
     "speed": {
       "filename": "Defilade-Demo-v0.1.212-speed.zip",
       "display_name": "Defilade-v0.1.212-倍速补丁.zip",
-      "size": 159383,
-      "sha256": "FF666A2453626A97501E1B6517AE226BEE5BC35186F23B452B2A3A62BAEF7207"
+      "size": 159915,
+      "sha256": "875AD74BD0D25F6945B79C6506C5B0447B8A68DEC620F9983DBE6BA5816353AE"
     },
     "bundle": {
       "filename": "Defilade-Demo-v0.1.212-bundle.zip",
       "display_name": "Defilade-v0.1.212-整合包.zip",
-      "size": 3395420,
-      "sha256": "DEBF9A56C1D58C5FF48645A412935E7E9E90FBD2058B6751B6427BFBD3E3E700"
+      "size": 3396177,
+      "sha256": "FF9F9109F6151FE3F8A91534BB08655B057FDDF1D5885D2264B3653D544315D8"
     }
   }
 }
