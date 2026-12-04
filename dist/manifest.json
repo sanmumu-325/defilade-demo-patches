@@ -3,7 +3,7 @@
   "version": "v0.1.212",
   "build_stamp": "04 Dec 06:23",
   "build_label": "Defilade Demo v0.1.212 (Build 04 Dec 06:23)",
-  "released_at": "2026-12-04T16:29:47+08:00",
+  "released_at": "2026-12-04T17:36:02+08:00",
   "known_builds": [
     {
       "stamp": "04 Dec 06:23",
@@ -22,38 +22,38 @@
     "zh": {
       "filename": "Defilade-Demo-v0.1.212-zh-CN.zip",
       "display_name": "Defilade-v0.1.212-汉化包.zip",
-      "size": 3233517,
-      "sha256": "37E6AF0649FF44888FED3CD404711E1294964840C4EF1FB26CAF4380F7C8F87A"
+      "size": 3233054,
+      "sha256": "E26A658D5B0CA3B647CFB204E2A907A1005A9DF67ED4ED82060723F774C90F9E"
     },
     "lan": {
       "filename": "Defilade-Demo-v0.1.212-lan.zip",
       "display_name": "Defilade-v0.1.212-联机补丁.zip",
-      "size": 161179,
-      "sha256": "5C5205AF41A96DB3D85ACC18DD1745D0C0ABFF99A0C71CF76DFB3634EDDB8AEA"
+      "size": 163172,
+      "sha256": "11BC09435CE5577A5A8865817E5DE51F50AFFF66F50A2AA9A491A48709E79A2C"
     },
     "unlock": {
       "filename": "Defilade-Demo-v0.1.212-unlock.zip",
       "display_name": "Defilade-v0.1.212-地图解锁.zip",
-      "size": 161130,
-      "sha256": "939CCA1FFD3F00FD71D8DE7ACB5DC7782F1C95676BB1402F8CDEFCEB363DCEA9"
+      "size": 163123,
+      "sha256": "9F9231028D6D387662D6072CE1C966B5E5206C81CF3B283104D2F509CE31C38B"
     },
     "all": {
       "filename": "Defilade-Demo-v0.1.212-lan-unlock.zip",
       "display_name": "Defilade-v0.1.212-联机+解锁.zip",
-      "size": 161802,
-      "sha256": "70E1A6E292B302D19CCD6E0E8118FB7FD7DDEFD4A9DB3C5254210FBED2DB1FFE"
+      "size": 163794,
+      "sha256": "F790376BED65CC0AB7B418F9C30941BCD840A5C53DCC40DE03BC7B436F4BB5B2"
     },
     "speed": {
       "filename": "Defilade-Demo-v0.1.212-speed.zip",
       "display_name": "Defilade-v0.1.212-倍速补丁.zip",
-      "size": 158019,
-      "sha256": "253979E00BC338B562F5AF9FB5A2DE4B8D2724BD4A1C326B600F0A701D5E3E59"
+      "size": 158018,
+      "sha256": "D784ACFD48D1DF7E2C2B07DBEA8DD0E9A41C3FEB4CDE761CB212105B44567EEC"
     },
     "bundle": {
       "filename": "Defilade-Demo-v0.1.212-bundle.zip",
       "display_name": "Defilade-v0.1.212-整合包.zip",
-      "size": 3389836,
-      "sha256": "3FA2A7D7D9F47CC26D1BEF2C96F0F8E8754B457C93679A7A3212C23AF8B945AB"
+      "size": 3392789,
+      "sha256": "9A43856F3541B572DD47255EACAF97E5F030F8B22CB0C3F8AE3F2934A5614DA0"
     }
   }
 }
