@@ -3,7 +3,7 @@
   "version": "v0.1.212",
   "build_stamp": "04 Dec 06:23",
   "build_label": "Defilade Demo v0.1.212 (Build 04 Dec 06:23)",
-  "released_at": "2026-12-04T17:40:00+08:00",
+  "released_at": "2026-12-04T17:45:41+08:00",
   "optional_update": true,
   "update_notes": [
     "解锁全部 12 种 AI 指挥官风格（锋矢/猛攻/铁壁/袭扰/铁甲/军需/诡道等），悬停可看战术说明",
@@ -34,32 +34,32 @@
     "lan": {
       "filename": "Defilade-Demo-v0.1.212-lan.zip",
       "display_name": "Defilade-v0.1.212-联机补丁.zip",
-      "size": 164539,
-      "sha256": "D3ECDADF6EB4797A20E8E8BD30DE2E19007BE66059DE785D2363C45BB962F3E1"
+      "size": 164610,
+      "sha256": "38DB7EADD32DFF2F031C2AB50C3E54E8FA7CF08B4EC731A13149AC4065E7CFEB"
     },
     "unlock": {
       "filename": "Defilade-Demo-v0.1.212-unlock.zip",
       "display_name": "Defilade-v0.1.212-地图解锁.zip",
-      "size": 164491,
-      "sha256": "06473AF70631548F04E69241175F100BA7044658C0FA0B1D2F08C23FF8BD5F08"
+      "size": 164562,
+      "sha256": "D6C39FDD94EBA25FFB627CE041ADACDA64613D04CF5CE5A1BEE755A4851234B0"
     },
     "all": {
       "filename": "Defilade-Demo-v0.1.212-lan-unlock.zip",
       "display_name": "Defilade-v0.1.212-联机+解锁.zip",
-      "size": 165165,
-      "sha256": "07443BAEFC38B1F838356E865369E7CCA067383536CC2778D9199ADA2CCF9A3D"
+      "size": 165236,
+      "sha256": "1916951EDAAF6AB8D9EF6C2D4B78DECC5FFD455C8BED384D828E38A53A90C2A2"
     },
     "speed": {
       "filename": "Defilade-Demo-v0.1.212-speed.zip",
       "display_name": "Defilade-v0.1.212-倍速补丁.zip",
-      "size": 159382,
-      "sha256": "25C81CA549A47514EBF1122D68E7743C32AD101C326CE99A393B0455017E3282"
+      "size": 159383,
+      "sha256": "FF666A2453626A97501E1B6517AE226BEE5BC35186F23B452B2A3A62BAEF7207"
     },
     "bundle": {
       "filename": "Defilade-Demo-v0.1.212-bundle.zip",
       "display_name": "Defilade-v0.1.212-整合包.zip",
-      "size": 3395349,
-      "sha256": "46EE2F45A1F512D1FFEB8B0748316485FCC6FCB75B33EF5A8268F0F0589810A4"
+      "size": 3395420,
+      "sha256": "DEBF9A56C1D58C5FF48645A412935E7E9E90FBD2058B6751B6427BFBD3E3E700"
     }
   }
 }
