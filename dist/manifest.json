@@ -3,7 +3,7 @@
   "version": "v0.1.212",
   "build_stamp": "04 Dec 06:23",
   "build_label": "Defilade Demo v0.1.212 (Build 04 Dec 06:23)",
-  "released_at": "2026-12-04T16:08:22+08:00",
+  "released_at": "2026-12-04T16:29:47+08:00",
   "known_builds": [
     {
       "stamp": "04 Dec 06:23",
@@ -21,39 +21,39 @@
   "packages": {
     "zh": {
       "filename": "Defilade-Demo-v0.1.212-zh-CN.zip",
-      "display_name": "Defilade-Demo-v0.1.212-20261204-1520-zh-CN-一键汉化包.zip",
-      "size": 3233337,
-      "sha256": "BE92AE6F018A85BA48004FE10226E02509DDF85DAED1743CC51EBEF73E9B4F9D"
+      "display_name": "Defilade-v0.1.212-汉化包.zip",
+      "size": 3233517,
+      "sha256": "37E6AF0649FF44888FED3CD404711E1294964840C4EF1FB26CAF4380F7C8F87A"
     },
     "lan": {
       "filename": "Defilade-Demo-v0.1.212-lan.zip",
-      "display_name": "Defilade-Demo-v0.1.212-联机补丁.zip",
-      "size": 161150,
-      "sha256": "0F2CF88BADCC67BEEE31DED8CBD459D975E08AD1B7E49A8E57635B5C27F8DCBE"
+      "display_name": "Defilade-v0.1.212-联机补丁.zip",
+      "size": 161179,
+      "sha256": "5C5205AF41A96DB3D85ACC18DD1745D0C0ABFF99A0C71CF76DFB3634EDDB8AEA"
     },
     "unlock": {
       "filename": "Defilade-Demo-v0.1.212-unlock.zip",
-      "display_name": "Defilade-Demo-v0.1.212-地图解锁补丁.zip",
-      "size": 161306,
-      "sha256": "4753863BB17FAEDA3F3B0EFDC72647298269B1332F57678FBEBBFE09D265E25B"
+      "display_name": "Defilade-v0.1.212-地图解锁.zip",
+      "size": 161130,
+      "sha256": "939CCA1FFD3F00FD71D8DE7ACB5DC7782F1C95676BB1402F8CDEFCEB363DCEA9"
     },
     "all": {
       "filename": "Defilade-Demo-v0.1.212-lan-unlock.zip",
-      "display_name": "Defilade-Demo-v0.1.212-联机+地图解锁补丁.zip",
-      "size": 162182,
-      "sha256": "72A0CC7513EA0DC278CF3D100A3BCAFB5A57135266E6A37E4D2004D93858249C"
+      "display_name": "Defilade-v0.1.212-联机+解锁.zip",
+      "size": 161802,
+      "sha256": "70E1A6E292B302D19CCD6E0E8118FB7FD7DDEFD4A9DB3C5254210FBED2DB1FFE"
     },
     "speed": {
       "filename": "Defilade-Demo-v0.1.212-speed.zip",
-      "display_name": "Defilade-Demo-v0.1.212-游戏倍速补丁.zip",
-      "size": 158196,
-      "sha256": "DD3527D4B47CAEEA01C20A82A37B44B253109E4046CD42709990ED1DC5B93015"
+      "display_name": "Defilade-v0.1.212-倍速补丁.zip",
+      "size": 158019,
+      "sha256": "253979E00BC338B562F5AF9FB5A2DE4B8D2724BD4A1C326B600F0A701D5E3E59"
     },
     "bundle": {
       "filename": "Defilade-Demo-v0.1.212-bundle.zip",
-      "display_name": "Defilade-Demo-v0.1.212-汉化+联机+地图解锁整合包.zip",
-      "size": 3391784,
-      "sha256": "BF7A210E9F19DFA91313477E36C7C42BF092F6D0D2E64B82093EC0A0D5C215C4"
+      "display_name": "Defilade-v0.1.212-整合包.zip",
+      "size": 3389836,
+      "sha256": "3FA2A7D7D9F47CC26D1BEF2C96F0F8E8754B457C93679A7A3212C23AF8B945AB"
     }
   }
 }
