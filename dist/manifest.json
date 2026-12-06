@@ -3,13 +3,13 @@
   "version": "v0.1.212",
   "build_stamp": "04 Dec 06:23",
   "build_label": "Defilade Demo v0.1.212 (Build 04 Dec 06:23)",
-  "released_at": "2026-12-05T00:37:20+08:00",
+  "released_at": "2026-12-06T11:26:25+08:00",
   "optional_update": true,
   "update_notes": [
+    "倍速补丁悬浮条改默认至右上角避开顶部菜单栏，支持按住「≡」手柄或倍速按钮自由拖动并自动记住位置",
     "补全前哨站全部可招募兵种（机枪手/观察员/迫击炮组/无人机操控员/运输员）、悬停说明及状态提示汉化",
     "修复安装解锁类补丁后「单人游戏 → 新手教程」入口被隐藏的问题",
-    "解锁全部 12 种 AI 指挥官风格（锋矢/猛攻/铁壁/袭扰/铁甲/军需/诡道等），悬停可看战术说明",
-    "优化自动更新线路（GitHub 直连优先 + jsDelivr CDN + 加速镜像，支持 SHA-256 校验）"
+    "解锁全部 12 种 AI 指挥官风格（锋矢/猛攻/铁壁/袭扰/铁甲/军需/诡道等），悬停可看战术说明"
   ],
   "known_builds": [
     {
@@ -35,32 +35,38 @@
     "lan": {
       "filename": "Defilade-Demo-v0.1.212-lan.zip",
       "display_name": "Defilade-v0.1.212-联机补丁.zip",
-      "size": 165425,
-      "sha256": "7118C17C63EBD4987535D864D753B3CF21AE41757BA89176FC02BE8736D1E9A2"
+      "size": 165530,
+      "sha256": "439280F87AE39D2554515CA55059EC7B1EE3D7767413E6621A40B3ACD1F150DF"
     },
     "unlock": {
       "filename": "Defilade-Demo-v0.1.212-unlock.zip",
       "display_name": "Defilade-v0.1.212-地图解锁.zip",
-      "size": 165381,
-      "sha256": "A5FE8BD2E2468D602B6B58C31B13F0FA98CD3F076EC7168269E2262818184150"
+      "size": 165481,
+      "sha256": "CC583D4C96EB2C1A8D0311758ECFF3837B87CDD85C36C8144B25A1E935C5369F"
     },
     "all": {
       "filename": "Defilade-Demo-v0.1.212-lan-unlock.zip",
       "display_name": "Defilade-v0.1.212-联机+解锁.zip",
-      "size": 166054,
-      "sha256": "ED7A73F32C66D6649DAD58CDB776B8C56A43D974432C868A5CC09B056344A7CA"
+      "size": 166152,
+      "sha256": "8B95FC89996B1C6BC98F8C6872E14525D298AAACA07ED1771A2B95BC31D0520D"
     },
     "speed": {
       "filename": "Defilade-Demo-v0.1.212-speed.zip",
       "display_name": "Defilade-v0.1.212-倍速补丁.zip",
-      "size": 159980,
-      "sha256": "C7788BB5361E463677DB6D8DFF5E68C932417A4C41FCF864CFEE011DCD15E57A"
+      "size": 160495,
+      "sha256": "3D064388FD835138610AC989C35D8ECA563A0A829344547FD1493FAACBDC7D01"
+    },
+    "mcp": {
+      "filename": "Defilade-Demo-v0.1.212-mcp.zip",
+      "display_name": "Defilade-v0.1.212-AI-MCP补丁.zip",
+      "size": 179587,
+      "sha256": "19D492D5DEB95BEDE3F613F1659BDBC9DE5878B34FD64040EBC13BF74F064B70"
     },
     "bundle": {
       "filename": "Defilade-Demo-v0.1.212-bundle.zip",
       "display_name": "Defilade-v0.1.212-整合包.zip",
-      "size": 3449703,
-      "sha256": "C84AFF07DA132748FCB101875D42CBA04C4C5A39642CC07DBFBCB5E6C07A8E31"
+      "size": 3449804,
+      "sha256": "A876931A55E425C55E7B96F94FACC44DEDE15D0EE8BCFC7C7525A56ACBBCE379"
     }
   }
 }
